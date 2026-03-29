@@ -1,0 +1,2 @@
+-- Seed data will be added in Day 7 (ThreatMap fake inspections)
+-- For now, seed data is created through the onboarding flow

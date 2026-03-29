@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* SwarmCast design tokens from ART.md */
+    --color-primary: #d97706;
+    --color-primary-hover: #b45309;
+    --color-secondary: #15803d;
+
+    --color-bg: #fafaf9;
+    --color-surface: #ffffff;
+    --color-border: #d6d3d1;
+    --color-text: #1c1917;
+    --color-text-secondary: #57534e;
+    --color-text-muted: #a8a29e;
+
+    --color-success: #16a34a;
+    --color-warning: #d97706;
+    --color-error: #dc2626;
+    --color-info: #2563eb;
+
+    /* Threat levels */
+    --color-threat-clear: #16a34a;
+    --color-threat-elevated: #eab308;
+    --color-threat-high: #f97316;
+    --color-threat-critical: #dc2626;
+
+    --radius-button: 12px;
+    --radius-card: 12px;
+    --radius-input: 8px;
+  }
+
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer utilities {
+  .touch-target {
+    min-height: 48px;
+    min-width: 48px;
+  }
+}
