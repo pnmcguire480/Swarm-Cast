@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Next.js
+.next/
+out/
+build/
+dist/
+
+# Environment
+.env
+.env.local
+.env.production
+.env.*.local
+
+# IDE
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Supabase
+supabase/.temp/
+
+# Testing
+coverage/
+playwright-report/
+test-results/
+
+# Build artifacts
+*.tsbuildinfo
+
+# Sentry
+.sentryclirc
+
+# Paladin reports
+paladin-reports/
+
+# SNIFFTEST is human-only but tracked in git
+# (agents are forbidden from reading it, not from it existing in the repo)
