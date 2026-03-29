@@ -37,51 +37,56 @@ SwarmCast is a mobile-first beekeeping platform that turns individual hive inspe
 ### Last Session
 
 - **Date:** 2026-03-29
-- **Duration:** Extended planning session
+- **Duration:** Extended planning + agent creation session
 - **Tier(s) Used:** Tier 5 (Strategist)
 - **What was accomplished:**
-  - Full scaffold audit completed — confirmed zero source code existed
+  - Full scaffold audit → confirmed zero source code
   - Deleted duplicate /SwarmCast/SwarmCast/ subfolder
-  - Deep domain research: beekeeping practices, certifications (EAS/OSBA), university programs, competitors, bee products/commerce, famous beekeepers
-  - Filled CONTEXT.md with comprehensive domain knowledge
-  - Filled SPEC.md with 6 feature chunks, data model, user stories, acceptance criteria
-  - Filled all core BabyTierOS docs
-  - Tech stack recommendation provided
+  - Deep domain research: practices, certifications, universities, competitors, products, history
+  - Filled ALL 10 BabyTierOS docs with SwarmCast-specific content
+  - Tech stack decided: Next.js 14+ PWA, Supabase, Whisper, TailwindCSS
+  - Git initialized, first commit (13 files, 2,676 lines)
+  - Created 15 beekeeping thinker agents (C:\Dev\AGENTS\agents\thinkers-named\Beekeeping\)
+  - Connected thinker agents to project via CLAUDE.md file index
 - **What broke or stalled:** Nothing — fresh start from zero
 - **Decisions made:**
-  - App-only focus (dad's website shelved due to family situation)
-  - No personal info in product — generic platform, lean into beekeeping history/future
+  - App-only focus (website shelved)
+  - No personal info — generic platform, lean into beekeeping history/future
   - Real-time threat mapping is the core differentiator
-  - Mutual aid hub is a future upgrade, not MVP
+  - Mutual aid hub is future upgrade, not MVP
   - Voice-first is non-negotiable design constraint
+  - Next.js PWA over React Native (no App Store friction)
+  - Supabase over Firebase (real SQL for geospatial queries)
+  - Whisper over Web Speech API (reliability on iOS)
 - **Next session should start with:**
-  - Review tech stack recommendation and decide
-  - Initialize git repo
+  - Create GitHub repo and push
+  - Scaffold Next.js app (pnpx create-next-app)
   - Begin Chunk 1 (HiveLog) implementation
 
 ### What Works Right Now
 
 - Complete documentation suite (all 10 BabyTierOS files populated)
-- Clear product spec with 6 feature chunks prioritized
-- Domain research captured in CONTEXT.md
+- 6 feature chunks prioritized with acceptance criteria
+- 15 beekeeping thinker agents ready for design/content guidance
+- Git initialized with clean first commit
 
 ### What's Broken Right Now
 
 - No source code exists yet
-- No git repository initialized
 - No dependencies installed
+- No GitHub remote
 
 ### What's Blocked
 
 | Blocked Item | Waiting On | Since |
 |-------------|-----------|-------|
-| Implementation | Tech stack decision finalized | 2026-03-29 |
+| Nothing — ready to build | — | — |
 
 ### Active Branch
 
-- **Branch name:** (no git yet)
-- **Purpose:** —
-- **Merge target:** —
+- **Branch name:** master (default)
+- **Purpose:** Foundation docs
+- **Merge target:** — (will switch to main + feature branches when scaffolding begins)
 
 ---
 
@@ -135,6 +140,7 @@ These rules apply to ALL AI agents at ALL tiers working on this project.
 - ART.md (building UI components)
 - SCENARIOS.md (implementing user-facing flows)
 - CONTEXT.md (domain background, terminology, beekeeping practices)
+- Beekeeping Thinker Agents (when designing features, writing tutorials, or making UX decisions — see File Index)
 
 ### Never Load
 
@@ -176,3 +182,30 @@ When starting a session:
 | **CONTEXT.md** | Domain knowledge, beekeeping practices, competitors | Background and motivation |
 | **SNIFFTEST.md** | Human-only test scenarios | NEVER (AI agents) |
 | **README.md** | Public project overview | External communication |
+
+### Beekeeping Thinker Agents
+
+15 thinking agents at `C:\Dev\AGENTS\agents\thinkers-named\Beekeeping\`. Each embodies a master beekeeper's philosophy, methodology, and voice. Use them when:
+- **Designing features** — ask "What would Langstroth think of this inspection flow?"
+- **Writing tutorials/learning content** — channel David Burns for beginners, Randy Oliver for evidence-based guidance, Brother Adam for breeding, von Frisch for science
+- **Making UX decisions** — Huber (accessibility), Root (beginner-friendliness), Prokopovych (scale)
+- **Resolving design debates** — Sharashkin vs vanEngelsdorp on treatment philosophy, Ramsey on mite biology, BIP on data methodology
+- **Writing the "soul" of the app** — St. Gobnait for the covenant, the mission, the WHY
+
+| Agent | File | Domain |
+|-------|------|--------|
+| Rev. L.L. Langstroth | thinker-langstroth.md | Hive design, observation, bee space |
+| Brother Adam | thinker-brother-adam.md | Genetics, breeding, long-term thinking |
+| Karl von Frisch | thinker-karl-von-frisch.md | Bee communication, experimental design |
+| Charles Dadant | thinker-charles-dadant.md | Knowledge distribution, publishing, supply chains |
+| A.I. Root | thinker-ai-root.md | Ohio heritage, beginner education, honest documentation |
+| Petro Prokopovych | thinker-prokopovych.md | Scale operations, standardization, logistics |
+| François Huber | thinker-francois-huber.md | Accessibility, experimental method, observation design |
+| Dr. Samuel Ramsey | thinker-samuel-ramsey.md | Varroa biology, paradigm-shifting research, science communication |
+| Dr. Leo Sharashkin | thinker-leo-sharashkin.md | Horizontal hives, treatment-free, natural beekeeping |
+| Randy Oliver | thinker-randy-oliver.md | Evidence-based practice, field trials, science translation |
+| Dennis vanEngelsdorp | thinker-dennis-vanengelsdorp.md | CCD, epidemiology, survey methodology, BIP |
+| Kirsten Traynor | thinker-kirsten-traynor.md | Queen quality, research translation, cross-Atlantic practice |
+| David Burns | thinker-david-burns.md | EAS Master Beekeeper, beginner mentoring, practical education |
+| Bee Informed Partnership | thinker-bee-informed-partnership.md | Population data, colony loss surveys, management correlations |
+| St. Gobnait | thinker-st-gobnait.md | Spiritual dimension, protection, the beekeeper's covenant |
