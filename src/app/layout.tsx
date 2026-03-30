@@ -31,9 +31,7 @@ export default function RootLayout({
         <link rel="icon" href="/icons/icon-192.png" />
         <link rel="apple-touch-icon" href="/icons/icon-192.png" />
       </head>
-      <body className="antialiased">
-        <main className="mx-auto max-w-app min-h-screen">{children}</main>
-      </body>
+      <body className="antialiased">{children}</body>
     </html>
   );
 }
